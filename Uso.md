@@ -1,4 +1,4 @@
-### Si deseas migrar la configuración que se quedo en los antiguos servidores de shurscript debes realizar estos pasos  
+### Si deseas migrar la configuración que se quedó en los antiguos servidores de shurscript debes realizar estos pasos  
 
 1. Apunta tu API Key, la puedes ver en la pestaña **Acerca de** del shurscript o entrando en tu **Panel Control** de FC, apartado **Temas Suscritos** > **Editar Carpetas**, ahí tendras una carpeta que se llamará shurkey-**XXXXXXXXXXXXXXXX**, ese **XXXXXXXXXXXXXXXX** es tu antigua API Key  
 
