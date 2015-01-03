@@ -1,4 +1,4 @@
-Si deseas migrar la configuración que se quedo en los antiguos servidores de shurscript debes realizar estos pasos  
+### Si deseas migrar la configuración que se quedo en los antiguos servidores de shurscript debes realizar estos pasos  
 
 1. Apunta tu API Key, la puedes ver en la pestaña **Acerca de** del shurscript o entrando en tu **Panel Control** de FC, apartado **Temas Suscritos** > **Editar Carpetas**, ahí tendras una carpeta que se llamará shurkey-**XXXXXXXXXXXXXXXX**, ese **XXXXXXXXXXXXXXXX** es tu antigua API Key  
 
@@ -8,7 +8,7 @@ Si deseas migrar la configuración que se quedo en los antiguos servidores de sh
       
     Además entrando en `https://nombre-de-mi-app.herokuapp.com/preferences?apikey=XXXXXXXXXXXXXXXX` podrás ver tu configuración  
 
-Para poder usar tu propio backend de shurscript tienes dos opciones
+### Para poder usar tu propio backend de shurscript tienes dos opciones
 * En el código javascript de shurscript que está en el plugin que uses (Greasemonkey, Tampermonkey, etc..) remplazar las referencias a `http://cloud.shurscript.org:8080/` por la URL de tu app `https://nombre-de-mi-app.herokuapp.com/`  
   
 * Instalar la nueva versión de shurscript que estoy desarrollando, cuando la tengas instalada verás una opción nueva en preferencias que se llama **Preferencias backend**, ahí puedes poner la URL de tu APP en Heroku para que la use, se debe poner de la siguiente manera `https://nombre-de-mi-app.herokuapp.com/` y pulsar en **Guardar URL**  
