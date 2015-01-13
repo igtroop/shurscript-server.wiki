@@ -30,11 +30,11 @@
     `https://mi-fantastica-app.herokuapp.com/ | https://git.heroku.com/mi-fantastica-app.git`  
     `Git remote heroku added`  
 
-8. Editamos el archivo server.js de la carpeta con el Notepad++ o cualquier editor que respete/entienda los finales de línea UNIX  
-9. Vamos a la línea 49 donde aparece:  
-    `var db_uri = process.env.MONGOLAB_URI || 'mongodb://localhost:27017/shurscript'`  
+8. Editamos el archivo app/config/config.json con el Notepad++ o cualquier editor que respete/entienda los finales de línea UNIX  
+9. Buscamos donde pone:  
+    `"db_uri" : "mongodb://localhost:27017/shurscript",`  
     Y cambiamos el URI del final por nuestra URI de mongolab.com, por ej:  
-    `var db_uri = process.env.MONGOLAB_URI || 'mongodb://mi_dbuser:mi_dbpassword@ds012234.mongolab.com:29911/shurdatabase'`  
+    `"db_uri" : "mongodb://mi_dbuser:mi_dbpassword@ds012234.mongolab.com:29911/shurdatabase"`  
     Guardamos los cambios y salimos  
 
 10. Ahora ponemos los siguientes comando para guardar los cambios que hemos hecho en nuestro git local:  
