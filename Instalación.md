@@ -30,7 +30,7 @@
     `https://mi-fantastica-app.herokuapp.com/ | https://git.heroku.com/mi-fantastica-app.git`  
     `Git remote heroku added`  
 
-8. Editamos el archivo app/config/config.json con el Notepad++ o cualquier editor que respete/entienda los finales de línea UNIX  
+8. Editamos el archivo **app/config/config.json** con el Notepad++ o cualquier editor que respete/entienda los finales de línea UNIX  
 9. Buscamos donde pone:  
     `"db_uri" : "mongodb://localhost:27017/shurscript",`  
     Y cambiamos el URI del final por nuestra URI de mongolab.com, por ej:  
