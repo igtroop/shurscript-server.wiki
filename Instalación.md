@@ -40,7 +40,7 @@
 10. Ahora ponemos los siguientes comando para guardar los cambios que hemos hecho en nuestro git local:  
 
     `git config --local user.email "yo@yo.yo"`  
-    `git add server.js`  
+    `git add app/config/config.json`  
     `git commit -m "Modificado URI BBDD"`  
     
     Si todo ha ido bien mostrará algo similar a esto:  
